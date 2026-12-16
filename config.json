@@ -1,14 +1,23 @@
 {
   "season": "2026-27",
   "updatedAt": "2026-12-16",
-  "announcementBanner": "2026-27 Eau Claire Girls schedule is live. Pull down on Schedule anytime to check for newly posted hotel booking links.",
+  "announcementBanner": "2026-27 schedules are live. Use the EC / MN toggle at the top of Schedule or Travel to switch branches anytime.",
   "programs": [
     {
       "id": "ec-girls",
       "name": "Eau Claire Girls",
+      "shortLabel": "EC • Eau Claire",
       "branchPrefix": "EC",
       "spreadsheetID": "1s0h5LSSBE3R0XPZbeR_UnrbfAAAqzdlupAqIX843dSE",
       "portalURL": "https://kokorovolleyball.com/club/ecgirlsclubseason"
+    },
+    {
+      "id": "mn-girls",
+      "name": "Twin Cities Girls",
+      "shortLabel": "MN • Twin Cities",
+      "branchPrefix": "MN",
+      "spreadsheetID": "",
+      "portalURL": "https://kokorovolleyball.com/club/tcgirlsclubseason"
     }
   ]
 }
