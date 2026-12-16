@@ -1,0 +1,14 @@
+{
+  "season": "2026-27",
+  "updatedAt": "2026-12-16",
+  "announcementBanner": "2026-27 Eau Claire Girls schedule is live. Pull down on Schedule anytime to check for newly posted hotel booking links.",
+  "programs": [
+    {
+      "id": "ec-girls",
+      "name": "Eau Claire Girls",
+      "branchPrefix": "EC",
+      "spreadsheetID": "1s0h5LSSBE3R0XPZbeR_UnrbfAAAqzdlupAqIX843dSE",
+      "portalURL": "https://kokorovolleyball.com/club/ecgirlsclubseason"
+    }
+  ]
+}
